@@ -1,1 +1,17 @@
-Welcome to the unity-apple-maps-docs wiki!
+# Apple Maps View Documentation
+
+<img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/icon.png" width="256">
+
+The plugin allows you to embed **Native [MKMapView](https://developer.apple.com/documentation/mapkit/mkmapview)** into your iOS-Unity game. Note, this is **NOT** a Web View and **NOT** a Texture, its native interactive Apple Map View.
+
+<img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/map_demo.png">
+
+## Limitations
+
+**Please read the limitations carefully before purchasing**
+
+* The plugin does NOT work in Editor! It is a native iOS view (not a web view) so performance is awesome but there is no way to get native iOS view working in Unity Editor.
+
+* You have to handle device orientation changes. Use `Screen.orientation` to determine screen orientation changes, when it changes, dismiss the view and show again passing new position rect.
+
+* **You cant move the view (e.g scroll in Unity view)**. The view for now is static and cant be moved around. Repositioning might be implemented in future. Please submit an issue to this repo to request this.
