@@ -28,22 +28,22 @@ Example of creating map view configuration:
 ```csharp
 AppleMapOptions CreateMapOptions()
 {
-	var latLng = new LocationCoordinate2D(regionLat.value, regionLng.value);
-	var span = new CoordinateSpan(regionLatSpan.value, regionLngSpan.value);
-	
-	var options = new AppleMapOptions();
-	options.Region(new CoordinateRegion(latLng, span))
-		.MapType((MapViewType) mapType.value)
-		.ScrollEnabled(scrollGesturesToggle.isOn)
-		.RotateEnabled(rotateGesturesToggle.isOn)
-		.ZoomEnabled(zoomGesturesToggle.isOn)
-		.PitchEnabled(pitchGesturesToggle.isOn)
-		.ShowBuildings(buildingsToggle.isOn)
-		.ShowCompass(compassToggle.isOn)
-		.ShowPointsOfInterest(pointsOfInterestToggle.isOn)
-		.ShowScale(scaleToggle.isOn)
-		.ShowTraffic(trafficToggle.isOn);
+    var latLng = new LocationCoordinate2D(regionLat.value, regionLng.value);
+    var span = new CoordinateSpan(regionLatSpan.value, regionLngSpan.value);
+    
+    var options = new AppleMapOptions();
+    options.Region(new CoordinateRegion(latLng, span))
+        .MapType((MapViewType) mapType.value)
+        .ScrollEnabled(scrollGesturesToggle.isOn)
+        .RotateEnabled(rotateGesturesToggle.isOn)
+        .ZoomEnabled(zoomGesturesToggle.isOn)
+        .PitchEnabled(pitchGesturesToggle.isOn)
+        .ShowBuildings(buildingsToggle.isOn)
+        .ShowCompass(compassToggle.isOn)
+        .ShowPointsOfInterest(pointsOfInterestToggle.isOn)
+        .ShowScale(scaleToggle.isOn)
+        .ShowTraffic(trafficToggle.isOn);
 
-	return options;
+    return options;
 }
 ```
