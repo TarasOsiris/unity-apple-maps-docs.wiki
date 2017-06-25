@@ -25,7 +25,7 @@ To customize what location is shown on the map and many many more settings, set 
 
 Example of creating map view configuration:
 
-```chsarp
+```csharp
 AppleMapOptions CreateMapOptions()
 {
 	var latLng = new LocationCoordinate2D(regionLat.value, regionLng.value);
