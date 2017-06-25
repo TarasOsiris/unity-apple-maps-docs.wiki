@@ -6,6 +6,11 @@ The plugin allows you to embed **Native [MKMapView](https://developer.apple.com/
 
 <img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/map_demo.png">
 
+## Supported features
+
+* At the moment the only thing you can do is show a map view at any position and size of your screen providing the following options:
+    * `Region`
+
 ## Limitations
 
 **Please read the limitations carefully before purchasing**
