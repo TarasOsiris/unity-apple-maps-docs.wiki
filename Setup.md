@@ -1,1 +1,1 @@
-TODO
+There are no special setup steps required and everything should run out of the box. Please run the demo project on your device to make sure everything works fine.
