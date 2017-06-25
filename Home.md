@@ -9,7 +9,12 @@ The plugin allows you to embed **Native [MKMapView](https://developer.apple.com/
 ## Supported features
 
 * At the moment the only thing you can do is show a map view at any position and size of your screen providing the following options:
-    * `Region`
+    * `Region` - location and its size to show on the map
+    * `MapType` - type of the map displayed like satellite, standard, hybrid etc.
+    * `ZoomEnabled`, `ScrollEnabled`, `PitchEnabled`, `RotateEnabled` - control various gestures allowed on the view by the user
+    * `ShowPointsOfInterest`, `ShowBuildings`, `ShowCompass`, `ShowScale`, `ShowTraffic` - whether to show certain things on the map
+
+* Annotations and other features are coming in the next updates. Please submit an issue to this repo to request feature that you are missing.
 
 ## Limitations
 
