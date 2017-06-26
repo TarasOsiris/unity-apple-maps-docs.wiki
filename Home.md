@@ -4,7 +4,7 @@
 
 The plugin allows you to embed **Native [MKMapView](https://developer.apple.com/documentation/mapkit/mkmapview)** into your iOS-Unity game. Note, this is **NOT** a Web View and **NOT** a Texture, its native interactive Apple Map View.
 
-<img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/map_demo.png">
+<img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/demo.png">
 
 ## Supported features
 
