@@ -47,3 +47,11 @@ AppleMapOptions CreateMapOptions()
     return options;
 }
 ```
+
+## Updating map properties
+
+To be implemented...
+
+## Setting displayed position and animating camera
+
+To be implemented...
