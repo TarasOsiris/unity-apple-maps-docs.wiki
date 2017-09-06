@@ -68,6 +68,30 @@ map.ShowsScale = true;
 map.ShowsTraffic = true;
 ```
 
+## Changing view size and screen position
+
+You can change the map view size and its position at any point in time.
+
+Example:
+
+```csharp
+var newScrenPosition = new Rect(100, 100, Screen.width / 2, Screen.height / 2);
+map.SetScreenPosition(newScrenPosition);
+```
+
 ## Setting displayed position and animating camera
 
-To be implemented...
+You can set the portion of the map that is currently shown and optionally animate the change
+
+Example:
+
+```csharp
+// Animate camera to show Berlin area
+var animated = true;
+var berlinLocation = new LocationCoordinate2D(52.485589, 13.442331);
+map.SetRegion(new CoordinateRegion(berlinLocation, new CoordinateSpan(5, 5)), animated);
+
+// Just center the camera on location not changing the current zoom level
+var animated = true;
+map.SetCenter(new LocationCoordinate2D(52.485589, 13.442331), animated);
+```
