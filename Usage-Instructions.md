@@ -50,7 +50,23 @@ AppleMapOptions CreateMapOptions()
 
 ## Updating map properties
 
-To be implemented...
+You can update certain properties after the map has been created. See `AppleMapsView.cs` for complete list of properties that you can set/get.
+
+Example:
+
+```csharp
+map.MapType = MapViewType.Satellite;
+map.CoordinateRegion = AppleMapsDemoUtils.BerlinRegion;
+map.IsScrollEnabled = true;
+map.IsRotateEnabled = true;
+map.IsZoomEnabled = true;
+map.IsPitchEnabled = true;
+map.ShowsBuildings = true;
+map.ShowsCompass = true;
+map.ShowsPointsOfInterest = true;
+map.ShowsScale = true;
+map.ShowsTraffic = true;
+```
 
 ## Setting displayed position and animating camera
 
