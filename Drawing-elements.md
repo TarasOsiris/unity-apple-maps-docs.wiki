@@ -9,6 +9,8 @@ For examples please check the demo inside the package.
 
 ## Point Annotations
 
+Draws a simple pin annotation with title and subtitle.
+
 Example:
 
 ```csharp
@@ -19,6 +21,8 @@ map.AddAnnotation(pointAnnotation);
 <img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/pin-annotation.png" width="400">
 
 ## Circles
+
+Draws a circle on the map. Note that after circle has been created its position and radius can no longer be changed. You will have to remove the circle and create a new one.
 
 Example:
 
@@ -39,6 +43,12 @@ map.AddOverlay(circle);
 
 ## Images
 
+Draws the image on the map.
+
+IMPORTANT!!! The first constructor parameter is image file name (including extension e.g. `my-overlay.png`) and this file must be inside your `Assets/StreamingAssets` folder in the root of your project. For the example see the dome project inside the package.
+
+Note that after the image has been added you cannot modify it. You will have to remove it and create a new one.
+
 Example:
 
 ```csharp
@@ -52,6 +62,8 @@ map.AddOverlay(imageOverlay);
 <img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/image-overlay.png" width="400">
 
 ## Polylines
+
+Draws a polyline. The points are connected end-to-end in the order that you provide them. The first and last points are not automatically connected to each other.
 
 Example:
 
@@ -78,6 +90,8 @@ map.AddOverlay(polyline);
 <img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/polyline.png" width="400">
 
 ## Polygons
+
+Draws a polygon on the map. The points you add to this overlay are connected end-to-end in the order you provide them. The first and last points are connected to each other to create a closed shape.
 
 Example:
 
