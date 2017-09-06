@@ -34,7 +34,7 @@ var circle = new Circle(berlinLocation, 100000)
 map.AddOverlay(circle);
 ```
 
-<img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/circle.png" width="300">
+<img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/circle.png" width="400">
 
 ## Images
 
