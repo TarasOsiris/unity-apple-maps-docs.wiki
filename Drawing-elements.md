@@ -16,6 +16,7 @@ var londonLocation = new LocationCoordinate2D(51.5285582, -0.2417005);
 pointAnnotation = new PointAnnotation(londonLocation, "London", "London is the capital of Great Britain");
 map.AddAnnotation(pointAnnotation);
 ```
+<img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/pin-annotation.png" width="400">
 
 ## Circles
 
@@ -41,24 +42,14 @@ map.AddOverlay(circle);
 Example:
 
 ```csharp
-polygon = new Polygon(new List<LocationCoordinate2D>
-{
-    new LocationCoordinate2D(37, -109.04),
-    new LocationCoordinate2D(41.05, -109.04),
-    new LocationCoordinate2D(41.05, -102.04),
-    new LocationCoordinate2D(37, -102.04)
-})
-{
-    LineWidth = 4,
-    LineCap = LineCap.Square,
-    LineJoin = LineJoin.Bevel,
-    LineDashPattern = new[] {1f, 3f, 8f},
-    LineDashPhase = 100,
-    MeterLimit = 15,
-    StrokeColor = Color.yellow
-};
-map.AddOverlay(polygon);
+const double northBound = 40.773941;
+const double southBound = 40.712216;
+const double eastBound = -74.12544;
+const double westBound = -74.22655;
+imageOverlay = new OverlayImage("newark.jpg", new LocationCoordinate2D(40.740, -74.18), northBound, southBound, eastBound, westBound);
+map.AddOverlay(imageOverlay);
 ```
+<img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/image-overlay.png" width="400">
 
 ## Polylines
 
