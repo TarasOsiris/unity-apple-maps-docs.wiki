@@ -1,5 +1,5 @@
 The plugin supports drawing a variety of elements on top of the map:
-* [Pin Annotations]()
+* [Point Annotations]()
 * [Circles]()
 * [Images]()
 * [Polylines]()
@@ -7,7 +7,7 @@ The plugin supports drawing a variety of elements on top of the map:
 
 For examples please check the demo inside the package.
 
-## Pin Annotations
+## Point Annotations
 
 Example:
 
