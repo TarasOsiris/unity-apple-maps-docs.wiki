@@ -75,6 +75,8 @@ polyline = new Polyline(new List<LocationCoordinate2D>
 map.AddOverlay(polyline);
 ```
 
+<img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/polyline.png" width="400">
+
 ## Polygons
 
 Example:
@@ -98,3 +100,5 @@ polygon = new Polygon(new List<LocationCoordinate2D>
 };
 map.AddOverlay(polygon);
 ```
+
+<img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/polygon.png" width="400">
