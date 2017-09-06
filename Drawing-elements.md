@@ -34,6 +34,8 @@ var circle = new Circle(berlinLocation, 100000)
 map.AddOverlay(circle);
 ```
 
+<img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/overlays/draw/pin-annotation.png" width="300">
+
 ## Images
 
 Example:
