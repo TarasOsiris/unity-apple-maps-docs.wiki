@@ -18,6 +18,9 @@ var londonLocation = new LocationCoordinate2D(51.5285582, -0.2417005);
 pointAnnotation = new PointAnnotation(londonLocation, "London", "London is the capital of Great Britain");
 map.AddAnnotation(pointAnnotation);
 ```
+
+To see all the properties which you can get and set see the `PointAnnotation.cs` class in the package.
+
 <img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/pin-annotation.png" width="400">
 
 ## Circles
@@ -38,6 +41,8 @@ var circle = new Circle(berlinLocation, 100000)
 };
 map.AddOverlay(circle);
 ```
+
+To see all the properties which you can get and set see the `Circle.cs` class in the package.
 
 <img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/circle.png" width="400">
 
@@ -60,6 +65,8 @@ imageOverlay = new OverlayImage("newark.jpg", new LocationCoordinate2D(40.740, -
 map.AddOverlay(imageOverlay);
 ```
 <img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/image-overlay.png" width="400">
+
+To see all the properties which you can get and set see the `OverlayImage.cs` class in the package.
 
 ## Polylines
 
@@ -86,6 +93,8 @@ polyline = new Polyline(new List<LocationCoordinate2D>
 };
 map.AddOverlay(polyline);
 ```
+
+To see all the properties which you can get and set see the `Polyline.cs` class in the package.
 
 <img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/polyline.png" width="400">
 
@@ -114,5 +123,6 @@ polygon = new Polygon(new List<LocationCoordinate2D>
 };
 map.AddOverlay(polygon);
 ```
+To see all the properties which you can get and set see the `Polygon.cs` class in the package.
 
 <img src="https://github.com/TarasOsiris/unity-apple-maps-docs/blob/master/images/draw/polygon.png" width="400">
