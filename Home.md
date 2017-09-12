@@ -22,10 +22,8 @@ The plugin allows you to embed **Native [MKMapView](https://developer.apple.com/
 
 * The plugin works **ONLY on iOS devices**
 
-* The view is **ALWAYS** shown on top of everything in your unity game. The view is implemented as an iOS native view on top of Unity Activity.
+* The view is **ALWAYS** shown on top of everything in your unity game. The view is implemented as an iOS native view on top of Unity Activity. You can't place any Unity content on top of it.
 
 * The plugin does NOT work in Editor! It is a native iOS view (not a web view) so performance is awesome but there is no way to get native iOS view working in Unity Editor.
 
-* You have to handle device orientation changes. Use `Screen.orientation` to determine screen orientation changes, when it changes, dismiss the view and show again passing new position rect.
-
-* **You cant move the view (e.g scroll in Unity view)**. The view for now is static and cant be moved around. Repositioning might be implemented in future. Please submit an issue to this repo to request this.
+* You have to handle device orientation changes. Use `Screen.orientation` to determine screen orientation changes, when it changes, dismiss the view and show again passing new position rect. See the demo inside the package for a working example.
