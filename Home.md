@@ -19,6 +19,9 @@ The plugin allows you to embed **Native [MKMapView](https://developer.apple.com/
 ## Limitations
 
 **Please read the limitations carefully before purchasing**
+
+* The plugin works **ONLY on iOS devices**
+
 * The view is **ALWAYS** shown on top of everything in your unity game. The view is implemented as an iOS native view on top of Unity Activity.
 
 * The plugin does NOT work in Editor! It is a native iOS view (not a web view) so performance is awesome but there is no way to get native iOS view working in Unity Editor.
