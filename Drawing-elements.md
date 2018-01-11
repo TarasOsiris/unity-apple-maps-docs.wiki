@@ -15,7 +15,8 @@ Example:
 
 ```csharp
 var londonLocation = new LocationCoordinate2D(51.5285582, -0.2417005);
-pointAnnotation = new PointAnnotation(londonLocation, "London", "London is the capital of Great Britain");
+var animatesDrop = true;
+pointAnnotation = new PointAnnotation(londonLocation, "London", "London is the capital of Great Britain", animatesDrop);
 map.AddAnnotation(pointAnnotation);
 ```
 
