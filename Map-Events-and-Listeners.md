@@ -12,3 +12,13 @@ _map.SetOnClickListener(location =>
     Debug.Log(location);
 });
 ```
+
+## Listening for pin selection events
+
+This listener will be called whenever pin that has callout is selected and callout is shown. (This happens after click on pin annotation)
+
+```csharp
+_map.SetOnPinSelectedListener((location, title, subtitle) => { 
+    Debug.Log(string.Format("Selected pin with location: {0}, title: {1}, subitle: {2}", location, title, subtitle)); 
+});
+```
